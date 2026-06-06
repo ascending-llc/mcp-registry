@@ -11,3 +11,4 @@ mcp-servers-registry
 | **[aws-mcp](https://github.com/ascending-llc/aws-mcp)** | Integrates AWS services for cloud resource management, automation, and reporting using MCP tools. | N/A | N/A |
 | **[mcp-perplexity](https://github.com/ascending-llc/mcp-perplexity)** | Connects Perplexity AI for advanced search, Q&A, and knowledge retrieval via MCP. | N/A | N/A |
 | **[mcp-tavily](https://github.com/ascending-llc/mcp-tavily)** | Integrates Tavily search and knowledge tools for conversational AI and data access through MCP. | N/A | N/A |
+| **[ShotAPI](https://github.com/smallhandsome/shotapi-mcp-server)** | Screenshot capture and HTML rendering MCP server for AI agents. Compatible with Claude, Cursor, and any MCP client. | N/A | N/A |
